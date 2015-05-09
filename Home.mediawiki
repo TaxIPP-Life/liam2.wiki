@@ -2,8 +2,8 @@ Welcome to the Til - liam2 wiki!
 
 Liste des différences entre la version standard de liam2 et la version adaptée sur Til:
 
- - le fichier [alignement] a été modifié d'une part pour développer une nouvelle façon de faire les tirages: la méthode sidewalk, d'autre part pour prévoir les cas où la période d'alignement renseignée ne correspondent pas au pas de la période.
+* le fichier [[alignement]] a été modifié d'une part pour développer une nouvelle façon de faire les tirages: la méthode sidewalk, d'autre part pour prévoir les cas où la période d'alignement renseignée ne correspondent pas au pas de la période.
 
-- le ficher [context] pour inclure la liste des périodes et l'index de la période. On en a besoin puisque les périodes sont des dates et non plus des entiers.
+* le ficher [[context]] pour inclure la liste des périodes et l'index de la période. On en a besoin puisque les périodes sont des dates et non plus des entiers.
 
 
