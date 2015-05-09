@@ -14,4 +14,15 @@ Liste des différences entre la version standard de liam2 et la version adaptée
 
 * on ajoute des fonctions dans [[exprmisc]] : celles liées à la date et celle qui appelle retraite de Til_Pension
 
+* dans importer on a modifié le csv2h5 en file2h5 pour que l'on puisse charger une table R et pas seulement un csv. Cela n'est plus forcément utile puisque l'on charge directement un h5 maintenant.
+
+* pour links, on prend en compte les modifications sur les dates dans le context. On ajoute aussi un autre type de lien, le one2one.
+
+* dans [[process]] on définit un ExtProcess qui permet d'ajouter une fonction vraiment spéciale comme l'est celle de OpenFisca
+
+* tfunc est un peu modifié pour que, pour les fonctions relatives à la date, on prennent en compte la nouvelle façon de prendre en compte les périodes
+
+* dans utils on ajoute la fonction add_month pour pouvoir ajouter un mois avec un format de date qui doit être un entier.
+
+Enfin pour [[simulation]] on a beaucoup de différences.
 
