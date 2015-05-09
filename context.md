@@ -1,6 +1,6 @@
 On avait 
 
-def new_context_like(context, length=None):
+    def new_context_like(context, length=None):
     if length is None:
         length = context_length(context)
     #FIXME: nan should come from somewhere else
@@ -12,7 +12,8 @@ def new_context_like(context, length=None):
 
 on ajoute deux lignes pour avoir:
 
-def new_context_like(context, length=None):
+
+    def new_context_like(context, length=None):
     if length is None:
         length = context_length(context)
     #FIXME: nan should come from somewhere else
