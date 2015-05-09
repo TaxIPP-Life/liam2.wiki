@@ -22,7 +22,7 @@ Liste des différences entre la version standard de liam2 et la version adaptée
 
 * tfunc est un peu modifié pour que, pour les fonctions relatives à la date, on prennent en compte la nouvelle façon de prendre en compte les périodes
 
-* dans utils on ajoute la fonction add_month pour pouvoir ajouter un mois avec un format de date qui doit être un entier.
+* dans utils on ajoute la fonction [[add_month]] pour pouvoir ajouter un mois avec un format de date qui doit être un entier.
 
 Enfin pour [[simulation]] on a beaucoup de différences.
 
