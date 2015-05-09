@@ -12,4 +12,6 @@ Liste des différences entre la version standard de liam2 et la version adaptée
 
 * une petite subtilité dans le ficher [[expr]]
 
+* on ajoute des fonctions dans [[exprmisc]] : celles liées à la date et celle qui appelle retraite de Til_Pension
+
 
