@@ -6,4 +6,10 @@ Liste des différences entre la version standard de liam2 et la version adaptée
 
 * le ficher [[context]] pour inclure la liste des périodes et l'index de la période. On en a besoin puisque les périodes sont des dates et non plus des entiers.
 
+* le ficher [[data]] modifie un peu tout pour introduire une valeur par défaut pour les variables.
+
+* le fichier entity est aussi modifié a plusieurs endroits pour intégrer les modifs précentes : valeur par défaut, utiliser l'indice de la date dans value_for_period
+
+* une petite subtilité dans le ficher [[expr]]
+
 
